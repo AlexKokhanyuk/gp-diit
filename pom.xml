@@ -129,6 +129,7 @@
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-maven-plugin</artifactId>
         <configuration>
+          <mainClass>edu.diploma.deadlocklab.SubjectDeleteDeadlockLabApplication</mainClass>
           <profiles>${spring-boot.run.profiles}</profiles>
           <jvmArguments>${spring-boot.run.jvmArguments}</jvmArguments>
         </configuration>
